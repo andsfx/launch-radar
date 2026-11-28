@@ -1,0 +1,4 @@
+wallet.json
+*.key
+out/
+transcripts.tar.gz
